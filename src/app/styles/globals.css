@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Poppins-SemiBold";
+  src: url("/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+:root {
+  --dark-teal: #006769;
+  --priColor: #F5F5F5;
+  --secColor: #FFFFFF;
+  --borderColor: #e0dfdf;
+  --textColor: #333333;
+  --form-bg:  #fff;
+
+}
+
+body {
+  background-color: var(--priColor);
+  font-family: "Poppins-Regular", sans-serif;
+  /* color: var(--textColor); */
+}
